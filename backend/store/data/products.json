@@ -1,0 +1,962 @@
+[
+ {
+  "slug": "khamrah",
+  "name": "Khamrah",
+  "brand": "Lattafa",
+  "gender": "unissex",
+  "family": "Gourmand",
+  "concentration": "Eau de Parfum",
+  "volume_ml": 100,
+  "price": 299.9,
+  "old_price": 379.9,
+  "tagline": "O clássico âmbar adocicado que conquistou o mundo",
+  "description": "Khamrah significa 'licor' em árabe, e o nome não é por acaso: tâmaras, praliné e especiarias quentes formam uma trilha envolvente, quase alcoólica, que termina em baunilha e benjoim. Fixação acima de 10 horas.",
+  "notes_top": [
+   "Canela",
+   "Noz-moscada",
+   "Bergamota"
+  ],
+  "notes_heart": [
+   "Tâmaras",
+   "Praliné",
+   "Tuberosa"
+  ],
+  "notes_base": [
+   "Baunilha",
+   "Fava tonka",
+   "Benjoim",
+   "Mirra"
+  ],
+  "occasions": [
+   "noite",
+   "inverno",
+   "encontro"
+  ],
+  "images": [
+   "/p/khamrah-0.webp",
+   "/p/khamrah-1.webp"
+  ],
+  "rating": 4.9,
+  "reviews": 2184,
+  "stock": 27,
+  "is_new": false,
+  "is_bestseller": true
+ },
+ {
+  "slug": "khamrah-qahwa",
+  "name": "Khamrah Qahwa",
+  "brand": "Lattafa",
+  "gender": "unissex",
+  "family": "Gourmand",
+  "concentration": "Eau de Parfum",
+  "volume_ml": 100,
+  "price": 319.9,
+  "old_price": null,
+  "tagline": "Café árabe torrado com cardamomo e baunilha",
+  "description": "A versão 'café' do Khamrah. O cardamomo e o gengibre abrem espaço para um café árabe cremoso, adoçado por praliné e frutas cristalizadas. Aconchegante e viciante.",
+  "notes_top": [
+   "Canela",
+   "Cardamomo",
+   "Gengibre"
+  ],
+  "notes_heart": [
+   "Praliné",
+   "Frutas cristalizadas",
+   "Flores brancas"
+  ],
+  "notes_base": [
+   "Café",
+   "Baunilha",
+   "Fava tonka",
+   "Almíscar"
+  ],
+  "occasions": [
+   "inverno",
+   "encontro",
+   "dia"
+  ],
+  "images": [
+   "/p/khamrah-qahwa-0.webp",
+   "/p/khamrah-qahwa-1.webp"
+  ],
+  "rating": 4.9,
+  "reviews": 1320,
+  "stock": 9,
+  "is_new": true,
+  "is_bestseller": false
+ },
+ {
+  "slug": "khamrah-dukhan",
+  "name": "Khamrah Dukhan",
+  "brand": "Lattafa",
+  "gender": "unissex",
+  "family": "Oriental",
+  "concentration": "Eau de Parfum",
+  "volume_ml": 100,
+  "price": 329.9,
+  "old_price": 359.9,
+  "tagline": "Incenso e tabaco defumado para noites marcantes",
+  "description": "Dukhan quer dizer 'fumaça'. Pimenta e especiarias encontram incenso e folha de tabaco, sobre uma base escura de ládano e âmbar. Para quem gosta de deixar rastro.",
+  "notes_top": [
+   "Pimenta",
+   "Especiarias",
+   "Cardamomo"
+  ],
+  "notes_heart": [
+   "Incenso",
+   "Tabaco",
+   "Tâmaras"
+  ],
+  "notes_base": [
+   "Ládano",
+   "Âmbar",
+   "Baunilha"
+  ],
+  "occasions": [
+   "noite",
+   "inverno"
+  ],
+  "images": [
+   "/p/khamrah-dukhan-0.webp",
+   "/p/khamrah-dukhan-1.webp"
+  ],
+  "rating": 4.8,
+  "reviews": 612,
+  "stock": 16,
+  "is_new": false,
+  "is_bestseller": true
+ },
+ {
+  "slug": "yara",
+  "name": "Yara",
+  "brand": "Lattafa",
+  "gender": "feminino",
+  "family": "Gourmand",
+  "concentration": "Eau de Parfum",
+  "volume_ml": 100,
+  "price": 219.9,
+  "old_price": 279.9,
+  "tagline": "Nuvem cremosa de orquídea, frutas e baunilha",
+  "description": "O best-seller feminino da Lattafa. Orquídea e heliotrópio com tangerina, num acorde gourmand de frutas tropicais que seca em baunilha, almíscar e sândalo. Doce na medida.",
+  "notes_top": [
+   "Orquídea",
+   "Heliotrópio",
+   "Tangerina"
+  ],
+  "notes_heart": [
+   "Acorde gourmand",
+   "Frutas tropicais"
+  ],
+  "notes_base": [
+   "Baunilha",
+   "Almíscar",
+   "Sândalo"
+  ],
+  "occasions": [
+   "dia",
+   "encontro",
+   "trabalho"
+  ],
+  "images": [
+   "/p/yara-0.webp",
+   "/p/yara-1.webp"
+  ],
+  "rating": 4.9,
+  "reviews": 3410,
+  "stock": 36,
+  "is_new": false,
+  "is_bestseller": true
+ },
+ {
+  "slug": "yara-candy",
+  "name": "Yara Candy",
+  "brand": "Lattafa",
+  "gender": "feminino",
+  "family": "Gourmand",
+  "concentration": "Eau de Parfum",
+  "volume_ml": 100,
+  "price": 239.9,
+  "old_price": null,
+  "tagline": "Morango, gardênia e açúcar: divertido e luminoso",
+  "description": "Um Yara mais travesso: morango e tangerina estouram como bala, com gardênia no coração e um fundo açucarado de baunilha e almíscar.",
+  "notes_top": [
+   "Morango",
+   "Tangerina"
+  ],
+  "notes_heart": [
+   "Gardênia",
+   "Frutas vermelhas"
+  ],
+  "notes_base": [
+   "Baunilha",
+   "Almíscar",
+   "Açúcar"
+  ],
+  "occasions": [
+   "dia",
+   "encontro"
+  ],
+  "images": [
+   "/p/yara-candy-0.webp",
+   "/p/yara-candy-1.webp"
+  ],
+  "rating": 4.7,
+  "reviews": 488,
+  "stock": 18,
+  "is_new": true,
+  "is_bestseller": false
+ },
+ {
+  "slug": "yara-tous",
+  "name": "Yara Tous",
+  "brand": "Lattafa",
+  "gender": "feminino",
+  "family": "Frutado",
+  "concentration": "Eau de Parfum",
+  "volume_ml": 100,
+  "price": 239.9,
+  "old_price": 269.9,
+  "tagline": "Manga, coco e maracujá: o verão em um frasco",
+  "description": "Tropical e solar. Manga, coco e maracujá na saída, jasmim e flor de laranjeira no corpo, e um fundo cremoso de baunilha. Perfeito para dias quentes.",
+  "notes_top": [
+   "Manga",
+   "Coco",
+   "Maracujá"
+  ],
+  "notes_heart": [
+   "Jasmim",
+   "Flor de laranjeira"
+  ],
+  "notes_base": [
+   "Baunilha",
+   "Almíscar",
+   "Âmbar"
+  ],
+  "occasions": [
+   "dia",
+   "trabalho"
+  ],
+  "images": [
+   "/p/yara-tous-0.webp",
+   "/p/yara-tous-1.webp"
+  ],
+  "rating": 4.8,
+  "reviews": 902,
+  "stock": 11,
+  "is_new": false,
+  "is_bestseller": false
+ },
+ {
+  "slug": "asad-elixir",
+  "name": "Asad Elixir",
+  "brand": "Lattafa",
+  "gender": "masculino",
+  "family": "Oriental",
+  "concentration": "Elixir",
+  "volume_ml": 100,
+  "price": 289.9,
+  "old_price": null,
+  "tagline": "A força do leão: pimenta, tabaco e baunilha",
+  "description": "A versão mais intensa do icônico Asad. Pimenta-preta e abacaxi abrem caminho para café, tabaco e patchouli. Âmbar e baunilha garantem projeção de sobra.",
+  "notes_top": [
+   "Pimenta-preta",
+   "Abacaxi",
+   "Tabaco"
+  ],
+  "notes_heart": [
+   "Café",
+   "Patchouli",
+   "Íris"
+  ],
+  "notes_base": [
+   "Âmbar",
+   "Baunilha",
+   "Ládano"
+  ],
+  "occasions": [
+   "noite",
+   "inverno"
+  ],
+  "images": [
+   "/p/asad-elixir-0.webp",
+   "/p/asad-elixir-1.webp"
+  ],
+  "rating": 4.8,
+  "reviews": 734,
+  "stock": 25,
+  "is_new": true,
+  "is_bestseller": false
+ },
+ {
+  "slug": "fakhar-extrait",
+  "name": "Fakhar Extrait",
+  "brand": "Lattafa",
+  "gender": "masculino",
+  "family": "Amadeirado",
+  "concentration": "Extrait de Parfum",
+  "volume_ml": 100,
+  "price": 279.9,
+  "old_price": 339.9,
+  "tagline": "Elegância dourada com fava tonka e âmbar",
+  "description": "Fakhar significa 'orgulho'. Bergamota e pimenta-rosa iluminam um coração de flor de laranjeira e lavanda, sobre base de fava tonka, âmbar e madeiras.",
+  "notes_top": [
+   "Bergamota",
+   "Pimenta-rosa"
+  ],
+  "notes_heart": [
+   "Flor de laranjeira",
+   "Lavanda"
+  ],
+  "notes_base": [
+   "Fava tonka",
+   "Âmbar",
+   "Madeiras"
+  ],
+  "occasions": [
+   "trabalho",
+   "encontro",
+   "noite"
+  ],
+  "images": [
+   "/p/fakhar-extrait-0.webp",
+   "/p/fakhar-extrait-1.webp"
+  ],
+  "rating": 4.7,
+  "reviews": 401,
+  "stock": 16,
+  "is_new": false,
+  "is_bestseller": false
+ },
+ {
+  "slug": "nebras",
+  "name": "Nebras",
+  "brand": "Lattafa",
+  "gender": "feminino",
+  "family": "Gourmand",
+  "concentration": "Eau de Parfum",
+  "volume_ml": 100,
+  "price": 279.9,
+  "old_price": null,
+  "tagline": "Cacau, frutas vermelhas e baunilha",
+  "description": "Nebras ('lanterna') é um gourmand sofisticado: frutas vermelhas e cacau, com toques de rosa e um fundo de baunilha e âmbar que dura o dia todo.",
+  "notes_top": [
+   "Frutas vermelhas",
+   "Cacau"
+  ],
+  "notes_heart": [
+   "Baunilha",
+   "Rosa"
+  ],
+  "notes_base": [
+   "Almíscar",
+   "Âmbar",
+   "Fava tonka"
+  ],
+  "occasions": [
+   "encontro",
+   "noite",
+   "inverno"
+  ],
+  "images": [
+   "/p/nebras-0.webp",
+   "/p/nebras-1.webp"
+  ],
+  "rating": 4.8,
+  "reviews": 356,
+  "stock": 20,
+  "is_new": true,
+  "is_bestseller": false
+ },
+ {
+  "slug": "qaed-al-fursan",
+  "name": "Qaed Al Fursan",
+  "brand": "Lattafa",
+  "gender": "masculino",
+  "family": "Frutado",
+  "concentration": "Eau de Parfum",
+  "volume_ml": 90,
+  "price": 189.9,
+  "old_price": 229.9,
+  "tagline": "Abacaxi e açafrão: fresco, frutado e barato de verdade",
+  "description": "O 'líder dos cavaleiros' é a porta de entrada dos árabes masculinos. Abacaxi suculento e açafrão sobre jasmim e um fundo amadeirado e ambarado.",
+  "notes_top": [
+   "Abacaxi",
+   "Açafrão"
+  ],
+  "notes_heart": [
+   "Jasmim"
+  ],
+  "notes_base": [
+   "Musgo",
+   "Madeiras",
+   "Âmbar"
+  ],
+  "occasions": [
+   "dia",
+   "trabalho"
+  ],
+  "images": [
+   "/p/qaed-al-fursan-0.webp",
+   "/p/qaed-al-fursan-1.webp"
+  ],
+  "rating": 4.6,
+  "reviews": 1288,
+  "stock": 16,
+  "is_new": false,
+  "is_bestseller": false
+ },
+ {
+  "slug": "eclaire-pistache",
+  "name": "Eclaire Pistache",
+  "brand": "Lattafa",
+  "gender": "feminino",
+  "family": "Gourmand",
+  "concentration": "Eau de Parfum",
+  "volume_ml": 100,
+  "price": 299.9,
+  "old_price": null,
+  "tagline": "Pistache, caramelo e leite: sobremesa de luxo",
+  "description": "A nova estrela da linha Eclaire. Pistache tostado e caramelo salgado envoltos em notas lácteas e açúcar, com fundo de baunilha e almíscar.",
+  "notes_top": [
+   "Pistache",
+   "Caramelo"
+  ],
+  "notes_heart": [
+   "Notas lácteas",
+   "Açúcar"
+  ],
+  "notes_base": [
+   "Baunilha",
+   "Almíscar"
+  ],
+  "occasions": [
+   "dia",
+   "encontro",
+   "inverno"
+  ],
+  "images": [
+   "/p/eclaire-pistache-0.webp",
+   "/p/eclaire-pistache-1.webp"
+  ],
+  "rating": 4.9,
+  "reviews": 215,
+  "stock": 30,
+  "is_new": true,
+  "is_bestseller": false
+ },
+ {
+  "slug": "badee-al-oud-amethyst-fusion",
+  "name": "Badee Al Oud Amethyst Fusion",
+  "brand": "Lattafa",
+  "gender": "unissex",
+  "family": "Oriental",
+  "concentration": "Eau de Parfum",
+  "volume_ml": 100,
+  "price": 309.9,
+  "old_price": 349.9,
+  "tagline": "Rosa, açafrão e oud em tom de ametista",
+  "description": "Da coleção Badee Al Oud, a Amethyst Fusion une rosa e açafrão a um oud macio e patchouli, com fundo ambarado. Luxuoso e moderno.",
+  "notes_top": [
+   "Rosa",
+   "Açafrão",
+   "Frutas"
+  ],
+  "notes_heart": [
+   "Oud",
+   "Patchouli"
+  ],
+  "notes_base": [
+   "Âmbar",
+   "Almíscar"
+  ],
+  "occasions": [
+   "noite",
+   "encontro"
+  ],
+  "images": [
+   "/p/badee-al-oud-amethyst-fusion-0-photo.webp",
+   "/p/badee-al-oud-amethyst-fusion-1-photo.webp"
+  ],
+  "rating": 4.7,
+  "reviews": 188,
+  "stock": 24,
+  "is_new": true,
+  "is_bestseller": false
+ },
+ {
+  "slug": "asad-polar",
+  "name": "Asad Polar",
+  "brand": "Lattafa",
+  "gender": "masculino",
+  "family": "Fresco",
+  "concentration": "Eau de Parfum",
+  "volume_ml": 100,
+  "price": 289.9,
+  "old_price": null,
+  "tagline": "Ar gelado das montanhas: artemísia, tangerina e cedro",
+  "description": "Lançamento. A família Asad em versão gelada: artemísia aromática, tangerina e cassis com lavanda, sobre âmbar, almíscar e cedro. Fresco sem perder presença.",
+  "notes_top": [
+   "Artemísia",
+   "Tangerina",
+   "Cassis"
+  ],
+  "notes_heart": [
+   "Lavanda",
+   "Gerânio"
+  ],
+  "notes_base": [
+   "Âmbar",
+   "Almíscar",
+   "Cedro"
+  ],
+  "occasions": [
+   "dia",
+   "trabalho"
+  ],
+  "images": [
+   "/p/lattafa-asad-polar-eau-de-parfum-0.webp",
+   "/p/lattafa-asad-polar-eau-de-parfum-1.webp"
+  ],
+  "rating": 4.8,
+  "reviews": 97,
+  "stock": 18,
+  "is_new": true,
+  "is_bestseller": false
+ },
+ {
+  "slug": "ana-abiyedh-scarlet",
+  "name": "Ana Abiyedh Scarlet",
+  "brand": "Lattafa",
+  "gender": "feminino",
+  "family": "Floral",
+  "concentration": "Eau de Parfum",
+  "volume_ml": 60,
+  "price": 199.9,
+  "old_price": 249.9,
+  "tagline": "Rosa vermelha e frutas silvestres",
+  "description": "Uma releitura vibrante do Ana Abiyedh: frutas vermelhas e rosa no topo, jasmim no corpo e um fundo limpo de almíscar e baunilha.",
+  "notes_top": [
+   "Frutas vermelhas",
+   "Rosa"
+  ],
+  "notes_heart": [
+   "Jasmim",
+   "Peônia"
+  ],
+  "notes_base": [
+   "Almíscar",
+   "Baunilha"
+  ],
+  "occasions": [
+   "dia",
+   "trabalho",
+   "encontro"
+  ],
+  "images": [
+   "/p/ana-abiyedh-scarlet-0.webp",
+   "/p/ana-abiyedh-scarlet-1.webp"
+  ],
+  "rating": 4.6,
+  "reviews": 322,
+  "stock": 21,
+  "is_new": false,
+  "is_bestseller": false
+ },
+ {
+  "slug": "9pm-night-out",
+  "name": "9PM Night Out",
+  "brand": "Afnan",
+  "gender": "masculino",
+  "family": "Oriental",
+  "concentration": "Eau de Parfum",
+  "volume_ml": 100,
+  "price": 349.9,
+  "old_price": null,
+  "tagline": "O irmão noturno do famoso 9PM",
+  "description": "Maçã e canela, lavanda e flor de laranjeira, e uma base doce de baunilha, fava tonka e âmbar. Feito para balada e para ser elogiado.",
+  "notes_top": [
+   "Maçã",
+   "Canela",
+   "Lavanda"
+  ],
+  "notes_heart": [
+   "Flor de laranjeira",
+   "Lírio do vale"
+  ],
+  "notes_base": [
+   "Baunilha",
+   "Fava tonka",
+   "Âmbar"
+  ],
+  "occasions": [
+   "noite",
+   "encontro"
+  ],
+  "images": [
+   "/p/9pm-night-out-0.webp",
+   "/p/9pm-night-out-1.webp"
+  ],
+  "rating": 4.8,
+  "reviews": 654,
+  "stock": 9,
+  "is_new": true,
+  "is_bestseller": true
+ },
+ {
+  "slug": "turathi-blue",
+  "name": "Turathi Blue",
+  "brand": "Afnan",
+  "gender": "masculino",
+  "family": "Fresco",
+  "concentration": "Eau de Parfum",
+  "volume_ml": 90,
+  "price": 399.9,
+  "old_price": 459.9,
+  "tagline": "Cítrico, mineral e elegante",
+  "description": "Toranja e bergamota com gengibre, coração de âmbar e sálvia, e fundo amadeirado com almíscar. Um fresco premium para o dia a dia.",
+  "notes_top": [
+   "Toranja",
+   "Bergamota",
+   "Gengibre"
+  ],
+  "notes_heart": [
+   "Âmbar",
+   "Sálvia"
+  ],
+  "notes_base": [
+   "Madeiras",
+   "Almíscar"
+  ],
+  "occasions": [
+   "dia",
+   "trabalho"
+  ],
+  "images": [
+   "/p/turathi-blue-homme-0.webp",
+   "/p/turathi-blue-homme-1.webp"
+  ],
+  "rating": 4.7,
+  "reviews": 276,
+  "stock": 32,
+  "is_new": false,
+  "is_bestseller": false
+ },
+ {
+  "slug": "supremacy-not-only-intense",
+  "name": "Supremacy Not Only Intense",
+  "brand": "Afnan",
+  "gender": "masculino",
+  "family": "Frutado",
+  "concentration": "Extrait de Parfum",
+  "volume_ml": 100,
+  "price": 459.9,
+  "old_price": null,
+  "tagline": "Cassis e musgo de carvalho em versão extrait",
+  "description": "Da coleção de luxo da Afnan. Cassis, bergamota e maçã abrem um coração de rosa e patchouli, com base de musgo de carvalho e âmbar. Projeção e fixação impressionantes.",
+  "notes_top": [
+   "Cassis",
+   "Bergamota",
+   "Maçã"
+  ],
+  "notes_heart": [
+   "Rosa",
+   "Patchouli"
+  ],
+  "notes_base": [
+   "Musgo de carvalho",
+   "Âmbar",
+   "Almíscar"
+  ],
+  "occasions": [
+   "trabalho",
+   "noite"
+  ],
+  "images": [
+   "/p/supremacy-not-only-intense-0.webp",
+   "/p/supremacy-not-only-intense-1.webp"
+  ],
+  "rating": 4.8,
+  "reviews": 418,
+  "stock": 10,
+  "is_new": false,
+  "is_bestseller": true
+ },
+ {
+  "slug": "turathi-red",
+  "name": "Turathi Red",
+  "brand": "Afnan",
+  "gender": "feminino",
+  "family": "Floral",
+  "concentration": "Eau de Parfum",
+  "volume_ml": 90,
+  "price": 389.9,
+  "old_price": null,
+  "tagline": "Rosa, pera e praliné num frasco escultural",
+  "description": "Frutas vermelhas e pera, com coração floral de rosa e jasmim, e um fundo gourmand de baunilha e praliné. Romântico e marcante.",
+  "notes_top": [
+   "Frutas vermelhas",
+   "Pera"
+  ],
+  "notes_heart": [
+   "Rosa",
+   "Jasmim"
+  ],
+  "notes_base": [
+   "Baunilha",
+   "Almíscar",
+   "Praliné"
+  ],
+  "occasions": [
+   "encontro",
+   "noite"
+  ],
+  "images": [
+   "/p/turathi-red-femme-0.webp",
+   "/p/turathi-red-femme-1.webp"
+  ],
+  "rating": 4.7,
+  "reviews": 201,
+  "stock": 25,
+  "is_new": false,
+  "is_bestseller": false
+ },
+ {
+  "slug": "supremacy-gold",
+  "name": "Supremacy Gold",
+  "brand": "Afnan",
+  "gender": "unissex",
+  "family": "Oriental",
+  "concentration": "Eau de Parfum",
+  "volume_ml": 100,
+  "price": 329.9,
+  "old_price": 389.9,
+  "tagline": "Laranja, rosa e oud dourado",
+  "description": "Laranja e bergamota iluminam rosa e oud, sobre baunilha e âmbar. Um oriental solar e versátil, que funciona do almoço ao jantar.",
+  "notes_top": [
+   "Laranja",
+   "Bergamota"
+  ],
+  "notes_heart": [
+   "Rosa",
+   "Oud"
+  ],
+  "notes_base": [
+   "Baunilha",
+   "Âmbar",
+   "Almíscar"
+  ],
+  "occasions": [
+   "dia",
+   "noite"
+  ],
+  "images": [
+   "/p/supremacy-gold-0.webp",
+   "/p/supremacy-gold-1.webp"
+  ],
+  "rating": 4.6,
+  "reviews": 143,
+  "stock": 16,
+  "is_new": false,
+  "is_bestseller": false
+ },
+ {
+  "slug": "club-de-nuit-intense-man",
+  "name": "Club de Nuit Intense Man",
+  "brand": "Armaf",
+  "gender": "masculino",
+  "family": "Amadeirado",
+  "concentration": "Eau de Parfum",
+  "volume_ml": 105,
+  "price": 349.9,
+  "old_price": 429.9,
+  "tagline": "O lendário abacaxi defumado da Armaf",
+  "description": "Um dos perfumes mais vendidos do mundo árabe. Limão, abacaxi, cassis e maçã com coração de rosa e bétula defumada, sobre almíscar, âmbar e patchouli.",
+  "notes_top": [
+   "Limão",
+   "Abacaxi",
+   "Cassis",
+   "Maçã"
+  ],
+  "notes_heart": [
+   "Bétula",
+   "Rosa",
+   "Jasmim"
+  ],
+  "notes_base": [
+   "Almíscar",
+   "Âmbar",
+   "Patchouli",
+   "Baunilha"
+  ],
+  "occasions": [
+   "noite",
+   "trabalho",
+   "encontro"
+  ],
+  "images": [
+   "/p/club-de-nuit-intense-man-edp-200ml-0.webp",
+   "/p/club-de-nuit-intense-man-edp-200ml-1.webp"
+  ],
+  "rating": 4.9,
+  "reviews": 4120,
+  "stock": 26,
+  "is_new": false,
+  "is_bestseller": true
+ },
+ {
+  "slug": "club-de-nuit-iconic",
+  "name": "Club de Nuit Iconic",
+  "brand": "Armaf",
+  "gender": "masculino",
+  "family": "Fresco",
+  "concentration": "Extrait de Parfum",
+  "volume_ml": 70,
+  "price": 369.9,
+  "old_price": null,
+  "tagline": "Azul, cítrico e incensado",
+  "description": "Toranja e cardamomo frescos sobre incenso e madeiras secas, com fundo de âmbar e fava tonka. O 'azul' que todo mundo pergunta o nome.",
+  "notes_top": [
+   "Toranja",
+   "Cardamomo",
+   "Bergamota"
+  ],
+  "notes_heart": [
+   "Incenso",
+   "Madeiras"
+  ],
+  "notes_base": [
+   "Âmbar",
+   "Fava tonka"
+  ],
+  "occasions": [
+   "dia",
+   "trabalho",
+   "noite"
+  ],
+  "images": [
+   "/p/armaf-club-de-nuit-iconic-extrait-de-par-0.webp",
+   "/p/armaf-club-de-nuit-iconic-extrait-de-par-1.webp"
+  ],
+  "rating": 4.8,
+  "reviews": 890,
+  "stock": 21,
+  "is_new": false,
+  "is_bestseller": true
+ },
+ {
+  "slug": "odyssey-mandarin-sky-elixir",
+  "name": "Odyssey Mandarin Sky Elixir",
+  "brand": "Armaf",
+  "gender": "masculino",
+  "family": "Gourmand",
+  "concentration": "Elixir",
+  "volume_ml": 100,
+  "price": 269.9,
+  "old_price": 319.9,
+  "tagline": "Tangerina caramelizada e fava tonka",
+  "description": "Edição limitada do sucesso Mandarin Sky. Tangerina e laranja-amarga caramelizadas, fava tonka e âmbar em versão elixir, ainda mais doce e duradoura.",
+  "notes_top": [
+   "Tangerina",
+   "Laranja-amarga"
+  ],
+  "notes_heart": [
+   "Caramelo",
+   "Fava tonka"
+  ],
+  "notes_base": [
+   "Âmbar",
+   "Madeiras"
+  ],
+  "occasions": [
+   "noite",
+   "inverno",
+   "encontro"
+  ],
+  "images": [
+   "/p/armaf-odyssey-mandarin-sky-elixir-limite-0.webp",
+   "/p/armaf-odyssey-mandarin-sky-elixir-limite-1-photo.webp"
+  ],
+  "rating": 4.8,
+  "reviews": 512,
+  "stock": 17,
+  "is_new": true,
+  "is_bestseller": false
+ },
+ {
+  "slug": "club-de-nuit-maleka",
+  "name": "Club de Nuit Maleka",
+  "brand": "Armaf",
+  "gender": "feminino",
+  "family": "Floral",
+  "concentration": "Eau de Parfum",
+  "volume_ml": 105,
+  "price": 329.9,
+  "old_price": null,
+  "tagline": "Feito para uma rainha: pera, flor de laranjeira e baunilha",
+  "description": "Maleka quer dizer 'rainha'. Frutas e pera suculenta abrem um buquê de flor de laranjeira e rosa, que repousa em baunilha cremosa e almíscar.",
+  "notes_top": [
+   "Pera",
+   "Frutas"
+  ],
+  "notes_heart": [
+   "Flor de laranjeira",
+   "Rosa"
+  ],
+  "notes_base": [
+   "Baunilha",
+   "Almíscar"
+  ],
+  "occasions": [
+   "encontro",
+   "noite"
+  ],
+  "images": [
+   "/p/armaf-club-de-nuit-maleka-eau-de-parfum--0.webp",
+   "/p/armaf-club-de-nuit-maleka-eau-de-parfum--1-photo.webp"
+  ],
+  "rating": 4.7,
+  "reviews": 166,
+  "stock": 21,
+  "is_new": true,
+  "is_bestseller": false
+ },
+ {
+  "slug": "club-de-nuit-imperiale",
+  "name": "Club de Nuit Imperiale",
+  "brand": "Armaf",
+  "gender": "feminino",
+  "family": "Floral",
+  "concentration": "Eau de Parfum",
+  "volume_ml": 105,
+  "price": 339.9,
+  "old_price": 399.9,
+  "tagline": "Branco, dourado e radiante",
+  "description": "Pera e bergamota sobre rosa e jasmim, com um fundo luminoso de almíscar, baunilha e âmbar. Sofisticação para todas as horas.",
+  "notes_top": [
+   "Pera",
+   "Bergamota"
+  ],
+  "notes_heart": [
+   "Rosa",
+   "Jasmim"
+  ],
+  "notes_base": [
+   "Almíscar",
+   "Baunilha",
+   "Âmbar"
+  ],
+  "occasions": [
+   "dia",
+   "trabalho"
+  ],
+  "images": [
+   "/p/armaf-club-de-nuit-imperiale-edp-105ml-0.webp",
+   "/p/armaf-club-de-nuit-imperiale-edp-105ml-1.webp"
+  ],
+  "rating": 4.7,
+  "reviews": 238,
+  "stock": 12,
+  "is_new": false,
+  "is_bestseller": false
+ }
+]
